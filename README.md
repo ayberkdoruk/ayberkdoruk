@@ -57,6 +57,6 @@ Zonguldak Bülent Ecevit Üniversitesi’nde Bilgisayar Mühendisliği öğrenci
 
 [Robotaksi Autonomy](https://github.com/ayberkdoruk/robotaksi-autonomy) projesinde LiDAR verisiyle engelleri takip ediyor, kayıtlı sürüş verileriyle algoritmaları test ediyorum. [Eğittiğim YOLO26s modeli](https://github.com/ayberkdoruk/yolo26-traffic-sign-detection) trafik levhaları, ışıklar ve pist işaretlerini 25 sınıfta tanıyor. ROS 2 düğümü, levhanın uzaklığını ZED 2 kameranın derinlik haritasından hesaplıyor.
 
-Robotik ve bilgisayarlı görü alanlarında **staj ve Erasmus** fırsatlarına açığım. [Bana e-posta gönderebilirsiniz.](mailto:ayberkdoruk.dev@gmail.com)
+[Bana e-posta gönderebilirsiniz.](mailto:ayberkdoruk.dev@gmail.com)
 
 <a href="mailto:ayberkdoruk.dev@gmail.com"><img src="assets/footer-pulse.gif" width="100%" alt="Open to robotics and computer vision internships · Zonguldak, Türkiye"></a>
