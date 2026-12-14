@@ -1,4 +1,8 @@
-<img src="assets/coast.png" width="100%" alt="Gün batımında Karadeniz kıyısında ilerleyen, tavanında LiDAR olan küçük bir otomobil">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/coast.png">
+  <img src="assets/coast.gif" width="100%" alt="Gün batımında Karadeniz kıyısında ilerleyen Robotaksi, tavanındaki LiDAR ile önündeki 120 derecelik alanı tarıyor.">
+</picture>
+
 
 ### Selam, ben Ayberk.
 
